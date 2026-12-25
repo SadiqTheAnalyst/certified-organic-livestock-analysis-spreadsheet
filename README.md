@@ -49,5 +49,5 @@ SWITCH, IFS, COUNTIFS, SUMIFS, HLOOKUP, VLOOKUP, MATCH, PROPER, TRIM, REGEXREPLA
 ## Author
 
 Abdulrahim
-LinkedIn: [your LinkedIn link]
-Portfolio: [your portfolio link]
+LinkedIn: [https://www.linkedin.com/in/abdulrahimsadiqabubakar/]
+Portfolio: [https://www.datascienceportfol.io/sadiqabdulrahim30]
